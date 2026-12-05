@@ -1,0 +1,14 @@
+[
+  { "id": 1, "clave": "7501000000011", "nombre": "Martillo de uña 16 oz", "categoria": "Herramienta", "precio": 189.0, "existencia": 14, "minimo": 5 },
+  { "id": 2, "clave": "7501000000028", "nombre": "Desarmador plano 1/4\"", "categoria": "Herramienta", "precio": 65.5, "existencia": 22, "minimo": 8 },
+  { "id": 3, "clave": "7501000000035", "nombre": "Pinzas de electricista 8\"", "categoria": "Herramienta", "precio": 245.0, "existencia": 6, "minimo": 5 },
+  { "id": 4, "clave": "7501000000042", "nombre": "Tornillo para madera 1\" (caja 100)", "categoria": "Tornillería", "precio": 78.0, "existencia": 40, "minimo": 10 },
+  { "id": 5, "clave": "7501000000059", "nombre": "Taquete plástico 1/4\" (bolsa 50)", "categoria": "Tornillería", "precio": 32.0, "existencia": 9, "minimo": 10 },
+  { "id": 6, "clave": "7501000000066", "nombre": "Cable THW calibre 12 (metro)", "categoria": "Eléctrico", "precio": 18.5, "existencia": 300, "minimo": 100 },
+  { "id": 7, "clave": "7501000000073", "nombre": "Apagador sencillo", "categoria": "Eléctrico", "precio": 42.0, "existencia": 3, "minimo": 6 },
+  { "id": 8, "clave": "7501000000080", "nombre": "Cinta de aislar negra", "categoria": "Eléctrico", "precio": 24.0, "existencia": 35, "minimo": 12 },
+  { "id": 9, "clave": "7501000000097", "nombre": "Codo PVC 1/2\"", "categoria": "Plomería", "precio": 9.5, "existencia": 60, "minimo": 20 },
+  { "id": 10, "clave": "7501000000103", "nombre": "Llave de paso 1/2\"", "categoria": "Plomería", "precio": 135.0, "existencia": 7, "minimo": 4 },
+  { "id": 11, "clave": "7501000000110", "nombre": "Pintura vinílica blanca 4 L", "categoria": "Pintura", "precio": 420.0, "existencia": 12, "minimo": 4 },
+  { "id": 12, "clave": "7501000000127", "nombre": "Brocha de 3\"", "categoria": "Pintura", "precio": 55.0, "existencia": 18, "minimo": 6 }
+]
